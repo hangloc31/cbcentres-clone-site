@@ -1,0 +1,20 @@
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const categoryRoutes_1 = __importDefault(require("./categoryRoutes"));
+const courseRoutes_1 = __importDefault(require("./courseRoutes"));
+const branchRoutes_1 = __importDefault(require("./branchRoutes"));
+const consultationRoutes_1 = __importDefault(require("./consultationRoutes"));
+const bannerRoutes_1 = __importDefault(require("./bannerRoutes"));
+const featureRoutes_1 = __importDefault(require("./featureRoutes"));
+const router = (0, express_1.Router)();
+router.use("/categories", categoryRoutes_1.default);
+router.use("/courses", courseRoutes_1.default);
+router.use("/branches", branchRoutes_1.default);
+router.use("/consultations", consultationRoutes_1.default);
+router.use("/banners", bannerRoutes_1.default);
+router.use("/features", featureRoutes_1.default);
+exports.default = router;

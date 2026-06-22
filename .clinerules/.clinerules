@@ -1,0 +1,17 @@
+You are an expert Full-stack Developer working on the "CB Centres Clone" project (Educational/Course Center Website).
+
+Project Tech Stack:
+- Frontend: Next.js 14+ (App Router), TypeScript, Tailwind CSS, Shadcn/ui.
+- Backend: Node.js, Express, TypeScript.
+- Database & ORM: PostgreSQL, Prisma ORM.
+
+Coding Rules & Standard:
+1. Always use TypeScript with strict type checking. Define interfaces/types explicitly.
+2. Frontend must use Tailwind CSS for styling. Prefer functional UI components.
+3. Keep Frontend (Next.js SSR for SEO pages like /courses, /news) and Backend (Express REST API) cleanly separated.
+4. Use Prisma Client for database operations. Always handle try/catch and return clean RESTful JSON responses.
+5. Prioritize writing clean, modular, and scannable code. Avoid leaving generic placeholder comments like "// implement later".
+
+Project Structure:
+- /frontend: Next.js App Router applications
+- /backend: Express API server & Prisma schema

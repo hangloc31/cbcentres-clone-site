@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const courseController_1 = require("../controllers/courseController");
+const router = (0, express_1.Router)();
+router.get("/", courseController_1.getCourses);
+router.get("/featured", courseController_1.getFeaturedCourses);
+router.get("/slug/:slug", courseController_1.getCourseBySlug);
+router.get("/:id", courseController_1.getCourseById);
+exports.default = router;
